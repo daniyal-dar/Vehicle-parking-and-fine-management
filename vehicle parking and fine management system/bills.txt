@@ -1,0 +1,7 @@
+PLate No: LHR1122
+Owner name: daniyal
+Entry Time: 15:5
+Exit Time: 16:0
+Position Row: 0 Column: 0 Floor: 0
+Total Bill: 137.5RS
+
